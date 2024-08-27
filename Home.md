@@ -1,6 +1,6 @@
 # Configuration
 
-##Code Examples:
+## Code Examples:
 
 ### myhome.yaml
 ```
