@@ -1,10 +1,9 @@
 # Configuration
 
-Code Examples:
+##Code Examples:
 
 ### myhome.yaml
-
-`
+```
 f454:
   mac: 'XX:XX:XX:XX:XX:XX'
   climate:
@@ -56,11 +55,9 @@ f454:
       standalone: True
       manufacturer: BTicino
       model: BNTH
-`
-
+```
 ### VMC Lovelace card:
-
-`
+```
 type: tile
 entity: climate.vmc_sensor
 name: Stato VMC
@@ -72,4 +69,4 @@ state_content:
   - last-changed
 tap_action:
   action: more-info
-`
+```
